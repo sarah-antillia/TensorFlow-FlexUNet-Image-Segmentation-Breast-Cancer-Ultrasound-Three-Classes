@@ -6,7 +6,7 @@ Lobular Carcinoma In Situ (LCIS) </b>
 our <a href="https://github.com/sarah-antillia/TensorFlow-FlexUNet-Image-Segmentation-Model">TensorFlowFlexUNet Model</a>
  (<b>TensorFlow Flexible UNet Image Segmentation Model for Multiclass</b>) and a 512x512 pixels PNG 
  <a href="https://drive.google.com/file/d/1T1H4-qnENWcaA11Jg7Xdx9bM75oCxZBG/view?usp=sharing">
-Augmented-Breast-Cancer-Three-Classes-ImageMask-Dataset.zip</a> with colorized masks
+Augmented-Breast-Cancer-Three-Classes-ImageMask-Dataset.zip</a> with colorized masks, which was derived by us from 
 <br><br>
 <a href="https://www.kaggle.com/datasets/ajithdari/breastmask-3-benign-malignant-and-lcis-dataset">
 <b>BreastMask-3: Benign, Malignant & LCIS Dataset
